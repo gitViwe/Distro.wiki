@@ -2,7 +2,7 @@ Welcome to the Distro wiki!
 
 ## gitViwe.Shared
 
-```csharp
+```
 dotnet add package gitViwe.Shared --version 1.4.4
 ```
 
@@ -122,7 +122,7 @@ public IActionResult Result([FromServices] IRedisDistributedCache redis, [FromBo
 ## Problem Details
 
 ### Nuget package:
-```csharp
+```
 dotnet add package gitViwe.Shared.ProblemDetail --version 1.4.4
 ```
 
