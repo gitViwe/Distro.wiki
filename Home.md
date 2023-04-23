@@ -21,6 +21,7 @@ Some custom exceptions
 class ForbiddenException { }
 class NotFoundException { }
 class UnauthorizedException { }
+class ServiceUnavailableException { }
 class ValidationException { }
 ```
 
