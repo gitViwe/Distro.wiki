@@ -37,7 +37,7 @@ static class Conversion {
     static byte[] ParseBase64WithoutPadding(string payload);
 }
 
-static class FileSizeFormatter {
+static class Formatter {
     static string FormatSize(long bytes)
 }
 
